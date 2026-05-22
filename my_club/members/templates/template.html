@@ -1,0 +1,127 @@
+{% load static %}
+<!DOCTYPE html>
+<!-- <html>
+    <body>
+        
+        {% include "mymenu.html" with me="TOBIAS" sponsor="YoYo" %}
+
+        <ul>
+            {% for x in fruits %}
+                <li>{{ forloop.counter0 }}</li>
+            {% endfor %}
+        </ul>
+
+        <ul>
+            {% for x in fruits %}
+                <li
+                {% if forloop.first %}
+                    style='background-color:lightblue; text-align: center; border: 2px solid; border-radius: 15px;'
+                {% endif %}
+                >{{ x }}</li>
+            {% endfor %}
+        </ul> 
+
+        <ul>
+            {% for x in fruits %}
+                <li
+                {% if forloop.last %}
+                    style='background-color:lightblue; text-align: center; border: 2px solid; border-radius: 15px;'
+                {% endif %}
+                >{{ x }}</li>
+            {% endfor %}
+        </ul> 
+
+        <ul>
+            {% for x in fruits %}
+                <li>{{ forloop.revcounter }}</li>
+            {% endfor %}
+        </ul> 
+
+        <ul>
+            {% for x in fruits %}
+                <li>{{ forloop.revcounter0 }}</li>
+            {% endfor %}
+        </ul> 
+        {%comment%}
+        <p>In views.py you can see how to import and fetch members from the database.</p>
+        {%endcomment%}
+
+    </body>
+</html>              -->
+
+<!-- <html>
+<body>
+
+<p>The queryset object:</p>
+{{ mymembers }}
+
+<table border='1'>
+  <tr>
+    <th>ID</th>
+    <th>Firstname</th>
+    <th>Lastname</th>
+  </tr>
+  {% for x in mymembers %}
+    <tr>
+      <td>{{ x.id }}</td>
+        <td>{{ x.firstname }}</td>
+      <td>{{ x.lastname }}</td>
+    </tr>
+  {% endfor %}
+</table>
+
+</body>
+</html>    -->
+ 
+<!-- 
+<html>
+<body>
+
+<p>The queryset object:</p>
+
+{{ mymembers }}
+
+<p>Loop through the items:</p>
+
+<table border='1'>
+  {% for x in mymembers %}
+    <tr>
+      <td>{{ x }}</td>
+    </tr>
+  {% endfor %}
+</table>
+
+</body>
+</html>     -->
+
+<html>
+    <!-- <link rel="stylesheet" href="{% static 'style.css' %}"> -->
+    <link rel="stylesheet" href="{% static 'style_global.css' %}">
+<body>
+
+<p>The queryset object:</p>
+
+{{ mymembers }}
+
+<p>Loop through the items:</p>
+
+<table border='1'>
+  <tr>
+    <th>ID</th>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Joining Date</th>
+  </tr>
+  {% for x in mymembers %}
+    <tr>
+      <td>{{ x.id }}</td>
+      <td>{{ x.firstname }}</td>
+      <td>{{ x.lastname }}</td>
+      <td>{{ x.joined_date }}</td>
+    </tr>
+  {% endfor %}
+</table>
+
+</body>
+</html> 
+
